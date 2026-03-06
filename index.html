@@ -1,0 +1,167 @@
+export interface Project {
+  id: string;
+  title: string;
+  description: string;
+  longDescription: string;
+  imageUrl: string;
+  downloadUrl: string;
+  fileName: string;
+  category: string;
+  version: string;
+  tags: string[];
+  createdAt: string;
+  downloads: number;
+  views: number;
+}
+
+export interface User {
+  id: string;
+  name: string;
+  email: string;
+  password: string;
+  createdAt: string;
+}
+
+export type Lang = 'tr' | 'en';
+export type Page = 'intro' | 'lang' | 'auth' | 'register' | 'login' | 'adminLogin' | 'dashboard' | 'admin';
+
+export const t: Record<Lang, Record<string, string>> = {
+  tr: {
+    welcome: 'Hoş Geldiniz',
+    login: 'Giriş Yap',
+    register: 'Kayıt Ol',
+    adminLogin: 'Admin Girişi',
+    name: 'İsim',
+    email: 'E-posta',
+    password: 'Şifre',
+    username: 'Kullanıcı Adı',
+    loginBtn: 'Giriş',
+    registerBtn: 'Kayıt Ol',
+    back: 'Geri',
+    projects: 'Projeler',
+    search: 'Proje Ara...',
+    all: 'Tümü',
+    download: 'İndir',
+    details: 'Detaylar',
+    version: 'Versiyon',
+    category: 'Kategori',
+    tags: 'Etiketler',
+    downloads: 'İndirmeler',
+    views: 'Görüntülenme',
+    noProjects: 'Henüz proje eklenmedi.',
+    logout: 'Çıkış',
+    adminPanel: 'Admin Paneli',
+    addProject: 'Proje Ekle',
+    editProject: 'Proje Düzenle',
+    deleteProject: 'Sil',
+    edit: 'Düzenle',
+    title: 'Başlık',
+    description: 'Açıklama',
+    longDescription: 'Detaylı Açıklama',
+    imageUrl: 'Görsel URL',
+    downloadUrl: 'İndirme Linki',
+    fileName: 'Dosya Adı',
+    save: 'Kaydet',
+    cancel: 'İptal',
+    manageProjects: 'Projeleri Yönet',
+    manageUsers: 'Kullanıcıları Yönet',
+    stats: 'İstatistikler',
+    totalProjects: 'Toplam Proje',
+    totalUsers: 'Toplam Kullanıcı',
+    totalDownloads: 'Toplam İndirme',
+    totalViews: 'Toplam Görüntülenme',
+    deleteUser: 'Kullanıcıyı Sil',
+    confirmDelete: 'Silmek istediğinize emin misiniz?',
+    loginError: 'E-posta veya şifre hatalı!',
+    adminError: 'Kullanıcı adı veya şifre hatalı!',
+    registerError: 'Bu e-posta zaten kayıtlı!',
+    registerSuccess: 'Kayıt başarılı! Giriş yapabilirsiniz.',
+    or: 'veya',
+    createdBy: 'Oluşturan: Algor',
+    skip: 'Geç',
+    close: 'Kapat',
+    web: 'Web',
+    mobile: 'Mobil',
+    desktop: 'Masaüstü',
+    game: 'Oyun',
+    tool: 'Araç',
+    ai: 'Yapay Zeka',
+    other: 'Diğer',
+    date: 'Tarih',
+    actions: 'İşlemler',
+    noUsers: 'Henüz kayıtlı kullanıcı yok.',
+    profile: 'Profil',
+    settings: 'Ayarlar',
+    darkMode: 'Karanlık Mod',
+    language: 'Dil',
+  },
+  en: {
+    welcome: 'Welcome',
+    login: 'Login',
+    register: 'Register',
+    adminLogin: 'Admin Login',
+    name: 'Name',
+    email: 'Email',
+    password: 'Password',
+    username: 'Username',
+    loginBtn: 'Login',
+    registerBtn: 'Register',
+    back: 'Back',
+    projects: 'Projects',
+    search: 'Search projects...',
+    all: 'All',
+    download: 'Download',
+    details: 'Details',
+    version: 'Version',
+    category: 'Category',
+    tags: 'Tags',
+    downloads: 'Downloads',
+    views: 'Views',
+    noProjects: 'No projects added yet.',
+    logout: 'Logout',
+    adminPanel: 'Admin Panel',
+    addProject: 'Add Project',
+    editProject: 'Edit Project',
+    deleteProject: 'Delete',
+    edit: 'Edit',
+    title: 'Title',
+    description: 'Description',
+    longDescription: 'Long Description',
+    imageUrl: 'Image URL',
+    downloadUrl: 'Download URL',
+    fileName: 'File Name',
+    save: 'Save',
+    cancel: 'Cancel',
+    manageProjects: 'Manage Projects',
+    manageUsers: 'Manage Users',
+    stats: 'Statistics',
+    totalProjects: 'Total Projects',
+    totalUsers: 'Total Users',
+    totalDownloads: 'Total Downloads',
+    totalViews: 'Total Views',
+    deleteUser: 'Delete User',
+    confirmDelete: 'Are you sure you want to delete?',
+    loginError: 'Invalid email or password!',
+    adminError: 'Invalid username or password!',
+    registerError: 'This email is already registered!',
+    registerSuccess: 'Registration successful! You can login now.',
+    or: 'or',
+    createdBy: 'Created by: Algor',
+    skip: 'Skip',
+    close: 'Close',
+    web: 'Web',
+    mobile: 'Mobile',
+    desktop: 'Desktop',
+    game: 'Game',
+    tool: 'Tool',
+    ai: 'AI',
+    other: 'Other',
+    date: 'Date',
+    actions: 'Actions',
+    noUsers: 'No registered users yet.',
+    profile: 'Profile',
+    settings: 'Settings',
+    darkMode: 'Dark Mode',
+    language: 'Language',
+  }
+};
